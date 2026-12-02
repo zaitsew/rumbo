@@ -169,4 +169,15 @@ The image needs Node 24 or newer for `node:sqlite`.
 
 Apache-2.0, see `LICENSE`.
 
+<details>
+<summary>❄</summary>
+
+> **24 Dec, 17:52.** "Everywhere, one night, open top, back for breakfast."
+>
+> Shortlist: 1 destination. Carriers that fly it: 0. Price: not seen on any page, so not reported.
+
+The owner chose it anyway.
+
+</details>
+
 <sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents[.](.github/egg/loop.geojson "Planned from one sentence: 19 cities, one loop, any order that looks good from orbit.")</sub>
