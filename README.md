@@ -179,4 +179,4 @@ The owner chose it anyway.">
 
 </details>
 
-<sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents[.](.github/egg/loop.geojson "Planned from one sentence: 19 cities, one loop, any order that looks good from orbit.")</sub>
+<sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
