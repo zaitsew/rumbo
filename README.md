@@ -176,3 +176,12 @@ Apache-2.0, see `LICENSE`.
 ## Easter egg
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 17:52. &quot;Everywhere, one night, open top, back for breakfast.&quot; Shortlist: 1 destination. Carriers that fly it: 0. Price: not seen on any page, so not reported. The owner chose it anyway.">
+
+---
+
+<p align="center">
+  <a href="https://zaitsew.com"><img src=".github/made-by.svg" width="100%" alt="Designed and built by Ivan Zaitsew, founder of Fabrique Futur"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/zaitsew">github.com/zaitsew</a> · <a href="https://zaitsew.com">zaitsew.com</a> · <a href="https://fafutur.com">fafutur.com</a>
+</p>
