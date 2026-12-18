@@ -169,8 +169,6 @@ The image needs Node 24 or newer for `node:sqlite`.
 
 Apache-2.0, see `LICENSE`.
 
-<sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
-
 ---
 
 ## Easter egg
