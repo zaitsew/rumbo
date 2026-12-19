@@ -165,6 +165,16 @@ The image needs Node 24 or newer for `node:sqlite`.
 | [Agent routines](routines/agents/README.md) | Scheduled runs per harness |
 | [Plugin](plugin/README.md) | The Claude Code plugin |
 
+## Privacy
+
+Rumbo has one user, its owner, and no analytics, ad SDK or error-reporting service. The profile, past trips, watches, observations, feedback and plans live in a local SQLite file. Every call that leaves the server is listed in the privacy document with its trigger, host, what is sent and how to turn it off.
+
+Details: [docs/PRIVACY.md](docs/PRIVACY.md).
+
+## Contributing and security
+
+Issues and small pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). To report a vulnerability privately, see [SECURITY.md](SECURITY.md).
+
 ## Licence
 
 Apache-2.0, see `LICENSE`.
