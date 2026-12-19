@@ -169,11 +169,12 @@ The image needs Node 24 or newer for `node:sqlite`.
 
 Apache-2.0, see `LICENSE`.
 
----
-
-## Easter egg
+<details>
+<summary>🎄</summary>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 17:52. &quot;Everywhere, one night, open top, back for breakfast.&quot; Shortlist: 1 destination. Carriers that fly it: 0. Price: not seen on any page, so not reported. The owner chose it anyway.">
+
+</details>
 
 ---
 
