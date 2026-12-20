@@ -21,8 +21,10 @@ function req(path: string, init: RequestInit & { key?: string | null } = {}): Re
 }
 
 const hours = (h: number) => new Date(Date.now() + h * 3_600_000).toISOString();
+// Dates a fixed calendar day would outlive: always 30 and 33 days ahead.
+const ahead = (days: number) => new Date(Date.now() + days * 86_400_000).toISOString().slice(0, 10);
 const live = (id: string, over: Record<string, unknown> = {}) =>
-  flight(id, { provenance: { source: "kiwi-mcp", url: "https://example.com/o", seen_at: hours(-2), expires_at: hours(40) }, depart_date: "2026-12-06", return_date: "2026-12-09", ...over });
+  flight(id, { provenance: { source: "kiwi-mcp", url: "https://example.com/o", seen_at: hours(-2), expires_at: hours(40) }, depart_date: ahead(30), return_date: ahead(33), ...over });
 
 beforeAll(async () => {
   process.env.RUMBO_DB = tmp.path;
