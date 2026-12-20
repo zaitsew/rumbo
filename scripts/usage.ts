@@ -1,16 +1,24 @@
-/** Counters for `./check.sh usage` and `teyla products`: key=value lines from the product's own store. */
-import { existsSync } from "node:fs";
-import { closeDb, dbPath, store } from "../src/server/store";
+/**
+ * Counters for `./check.sh usage` and `teyla products`: key=value lines from the product's own store.
+ * A local database (RUMBO_DB, default ./data/rumbo.db) wins; with none, the live store on the droplet is
+ * read over ssh, read-only (scripts/usage-source.ts). With neither: usage_probe=unreachable and a reason,
+ * never zeros.
+ */
+import { createStore, dbPath, openDb, type Db } from "../src/server/store";
 import { loadEnv } from "./env";
+import { printProbe } from "./usage-source";
 
 loadEnv();
-const path = dbPath();
-if (path !== ":memory:" && !existsSync(path)) {
-  // No database yet is a finding, not an error; do not create one just to count it.
-  for (const k of ["observations", "observations_7d", "watches_active", "plans", "feedback_7d"]) console.log(`${k}=0`);
-  console.log("last_collect_at=never");
-  console.log("db=missing");
-} else {
-  for (const [k, v] of Object.entries(store().usage())) console.log(`${k}=${v}`);
-  closeDb();
-}
+printProbe<Db>({
+  localPath: dbPath(),
+  live: { host: "deploy@159.89.99.84", container: "srv-rumbo-1", path: "/data/rumbo.db" },
+  local: (path) => {
+    const db = openDb(path);
+    try {
+      return createStore(db).usage();
+    } finally {
+      db.close();
+    }
+  },
+  counters: (db) => createStore(db).usage(),
+});

@@ -40,7 +40,7 @@ Without `RUMBO_OWNER_KEY` the server refuses everything, even on localhost: page
 | Command | What it does |
 |---|---|
 | `npm run seed-profile` | Loads a profile from the gitignored `profile.local.yaml` (copy `profile.example.yaml`) |
-| `./check.sh usage` | Prints counters from the database: observations, watches, plans, feedback, last collect |
+| `./check.sh usage` | Prints counters: observations, watches, plans, feedback, last collect. Reads `./data/rumbo.db`, else the live store on the droplet (read-only, over ssh); `usage_probe=unreachable` and a reason when neither answers |
 
 ## JSON API
 
