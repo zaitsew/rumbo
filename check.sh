@@ -13,7 +13,7 @@ cd "$(dirname "$0")"
 # Supabase product reads its counters with: teyla probe-sql <ref> "select …"
 case "${1:-}" in
   usage)
-    # Counters come from the product's own SQLite store (RUMBO_DB, default ./data/rumbo.db).
+    # Counters come from the product's own SQLite store: RUMBO_DB (default ./data/rumbo.db), else the live store on the droplet, read-only over ssh (scripts/usage-source.ts).
     if [ -d node_modules ]; then
       npm run -s usage
     else
